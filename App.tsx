@@ -93,7 +93,7 @@ const researchProjects = [
     date: "11/2025 – 5/2026",
     icon: Wind,
     tags: ["MPS", "Deep Learning", "Himalayas", "Coastal Region"],
-    desc: "Developed advanced gap-filling methodologies using Multiple-Point Statistics (MPS) and Deep Learning for wind field data reconstruction in the Indian Himalayan Region. Addressing sensor failures in complex terrain, achieving over 90% reconstruction accuracy to support climate modeling and renewable energy assessment."
+    desc: "Developed advanced gap-filling methodologies using Multiple-Point Statistics (MPS) and Deep Learning for wind field data reconstruction in the Indian Coastal Region (Andhra Pradesh). Addressing sensor failures in complex terrain, achieving over 90% reconstruction accuracy to support climate modeling and renewable energy assessment."
   },
   {
     title: "Fog Impacts in Central and Northern India: A Comparative Analysis",
@@ -101,7 +101,7 @@ const researchProjects = [
     date: "04/2025 – 11/2025",
     icon: Globe,
     tags: ["Meteorology", "ML", "Aviation Safety"],
-    desc: "Analyzing meteorological characteristics of fog events in Bhopal and Lucknow (2016-2024). Studied humidity, dew-point spread, and aerosol inhibition. Validating fog prediction models using machine learning with a target accuracy of >80% to build safer transportation systems."
+    desc: "Analysing meteorological characteristics of fog events in Bhopal and Lucknow (2016-2024). Studied humidity, dew-point spread, and aerosol inhibition. Validating fog prediction models using machine learning with a target accuracy of >80% to build safer transportation systems."
   },
   {
     title: "Deep Learning-based Downscaling of Surface Wind Fields",
@@ -228,7 +228,7 @@ const App: React.FC = () => {
               <span className="italic text-earth-600">Planet's Future.</span>
             </h1>
             <p className="text-xl md:text-2xl text-stone-600 dark:text-stone-400 font-light max-w-2xl leading-relaxed mb-12">
-              Final-year BSMS student at IISER Bhopal, blending Geostatistics, Machine Learning, and Earth Sciences to solve critical environmental challenges.
+              PhD student at IIT Bombay, blending Geostatistics, Machine Learning, and Optimisation to solve critical environmental challenges.
             </p>
             
             <div className="flex flex-wrap gap-6">
@@ -255,9 +255,9 @@ const App: React.FC = () => {
           <div className="md:col-span-6">
             <SectionHeading subtitle="Profile">The Vision</SectionHeading>
             <p className="text-lg text-stone-600 dark:text-stone-300 leading-relaxed mb-8">
-              Deeply passionate about earth and environmental science, I am driven to make a meaningful impact through research. 
+              Deeply passionate about Earth and environmental science, I am driven to make a meaningful impact through research. 
               My goal is to explore the boundless possibilities within the Earth and Environmental Sciences, contributing to positive 
-              change while immersing in all facets of this captivating discipline.
+              change while immersing myself in all facets of this captivating discipline.
             </p>
             <div className="grid grid-cols-2 gap-8 mb-12">
               <div>
@@ -430,7 +430,7 @@ const App: React.FC = () => {
                   title: "PhD (Environmental Science and Engineering Department)", 
                   place: "IIT Bombay", 
                   date: "2026 – Present",
-                  desc: "Current research focuses on flood risk assesment and different aspects of hydrology."
+                  desc: "Flood risk in Mumbai is influenced by hazard, exposure, and vulnerability, but current operational maps only take hazard into account. Real events cause rapid changes in tide, population, and infrastructure. This doctoral research creates a comprehensive flood-risk framework for the Mumbai Metropolitan Region, producing probabilistic risk maps to guide emergency responders in prioritising alerts and assistance."
                 },
                 { 
                   title: "BS-MS (Earth and Environmental Science)", 
