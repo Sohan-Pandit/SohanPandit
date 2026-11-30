@@ -579,10 +579,10 @@ const App: React.FC = () => {
                   </div>
                 </div>
               </div>
-            </div>
+            </div> */}
           </div>
         </div>
-      </section> */}
+      </section>
       
             {/* 3. CONTACT SECTION */}
             <section id="contact" className="py-32 bg-stone-50 dark:bg-stone-900">
