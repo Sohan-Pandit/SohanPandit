@@ -537,9 +537,12 @@ const App: React.FC = () => {
               <div className="space-y-12">
                 {[
                   { label: "Programming", items: ["Python", "C", "SQL", "HTML"] },
-                  { label: "Geospatial", items: ["QGIS", "Google Earth Engine", "ArcMap", "WRF"] },
-                  { label: "Computational", items: ["MATLAB", "Mathematica", "Stata", "Latex"] },
-                  { label: "Labs", items: ["Geophysical Interpretation", "Spectrophotometry", "Water Quality Analysis"] }
+                  { label: "Flood & Hydrodynamic Modelling", items: ["LISFLOOD-FP", "HEC-RAS (1D/2D)", "CaMa-Flood"] },
+                  { label: "Climate & NWP", items: ["WRF", "CDO / netCDF"] },
+                  { label: "Geospatial & Remote Sensing", items: ["QGIS", "ArcGIS Pro", "Google Earth Engine"] },
+                  { label: "Scientific Computing", items: ["MATLAB", "Mathematica", "Stata"] },
+                  { label: "Tools & Workflow", items: ["Git", "LaTeX"] },
+                  { label: "Laboratory & Field", items: ["Water quality analysis (COD, BOD, alkalinity)", "Geophysical data interpretation"] },
                 ].map(group => (
                   <div key={group.label}>
                     <h4 className="text-[10px] font-bold uppercase tracking-[0.4em] text-stone-400 mb-4">{group.label}</h4>
@@ -620,7 +623,7 @@ const App: React.FC = () => {
                 </div>
                 <div>
                   <p className="text-[10px] font-bold uppercase tracking-widest text-stone-400 mb-1">Location</p>
-                  <p className="font-serif text-lg">IISER Bhopal, India</p>
+                  <p className="font-serif text-lg">IIT Bombay, India</p>
                 </div>
               </motion.div>
   
