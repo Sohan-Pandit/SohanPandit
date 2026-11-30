@@ -92,7 +92,7 @@ const researchProjects = [
     guide: "Guide: Dr. Sanjeev Kumar Jha, IISER-B",
     date: "11/2025 – 5/2026",
     icon: Wind,
-    tags: ["MPS", "Deep Learning", "Himalayas", "Coastal Region"],
+    tags: ["MPS", "Deep Learning", "ERA5", "Coastal Region"],
     desc: "Developed advanced gap-filling methodologies using Multiple-Point Statistics (MPS) and Deep Learning for wind field data reconstruction in the Indian Coastal Region (Andhra Pradesh). Addressing sensor failures in complex terrain, achieving over 90% reconstruction accuracy to support climate modeling and renewable energy assessment."
   },
   {
@@ -100,7 +100,7 @@ const researchProjects = [
     guide: "Guide: Dr. Sanjeev Kumar Jha, IISER-B",
     date: "04/2025 – 11/2025",
     icon: Globe,
-    tags: ["Meteorology", "ML", "Aviation Safety"],
+    tags: ["Meteorology", "ML", "Transport Safety"],
     desc: "Analysing meteorological characteristics of fog events in Bhopal and Lucknow (2016-2024). Studied humidity, dew-point spread, and aerosol inhibition. Validating fog prediction models using machine learning with a target accuracy of >80% to build safer transportation systems."
   },
   {
@@ -108,7 +108,7 @@ const researchProjects = [
     guide: "Guide: Dr. Sanjeev Kumar Jha, IISER-B",
     date: "08/2025 – 01/2026",
     icon: Code,
-    tags: ["Downscaling", "Bias Correction", "Hydrology"],
+    tags: ["Downscaling", "Bias Correction"],
     desc: "Developing a deep learning framework to enhance spatial resolution and accuracy of surface wind data. Integrates advanced learning models with statistical correction for terrain-wind interactions, critical for snowpack and hydrological modeling in the Himalayas."
   },
   {
@@ -133,7 +133,7 @@ const researchProjects = [
     date: "12/2023 – 01/2024",
     icon: Waves,
     tags: ["Anthropogenic Study", "Time-series", "Python/MATLAB"],
-    desc: "Focused on evaluating flood hazards integrating climatic and anthropogenic variables (urbanization, deforestation). Analyzed river discharge and precipitation trends to identify spatial hotspots of vulnerability for adaptive flood management strategies."
+    desc: "Focused on evaluating flood hazards by integrating climatic and anthropogenic variables (urbanization, deforestation). Analyzed river discharge and precipitation trends to identify spatial hotspots of vulnerability for adaptive flood management strategies."
   }
 ];
 
